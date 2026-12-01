@@ -23,9 +23,7 @@ This project uses a vision transformer from the DINO family to extract features 
 
 
 
-Data preprocessing  -> NEURAL COMP1  -> NEURAL COMP2 -> Generate Diagnostic Report
-
-&#x09;	       4-classifier     Segmentation 
+![MRI Pipeline Diagram](pipeline_diagram.png)
 
 
 
@@ -35,11 +33,13 @@ Data preprocessing  -> NEURAL COMP1  -> NEURAL COMP2 -> Generate Diagnostic Repo
 
 
 
-**NOTE:** when programming the .ipynb files I hardcoded the paths, so they might need to be changed since I moved them to a single folder to share.
+**NOTEs:** 
+Access provided only to UW-Madison Google Workspace members through link. 
+
+Some of the .ipynb file paths were hardcoded, so they might need to be revised
 
 
-
-https://drive.google.com/drive/folders/10KGwKTI1Dsz\_qcMMu-1BI5BsthOh6k35?usp=sharing
+https://drive.google.com/drive/folders/10KGwKTI1Dsz_qcMMu-1BI5BsthOh6k35?usp=sharing
 
 
 
